@@ -1,0 +1,329 @@
+:root{
+  /* typing effect */
+
+--clr1:#D9F2B4;
+--clr2:#D3FAC7;
+}
+
+
+
+
+
+
+
+
+
+
+#home.content.active{
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap:3rem;
+  width: 90%;
+  max-width: 700px;
+  margin: 2rem auto;
+
+}
+
+/*----------------------------------------------------------------------------------- for circle effect  */
+.Profile-img{
+width: 260px;
+height: 270px;
+border-radius: 50%;
+position: relative;
+display: flex;
+align-items: center;
+justify-content: center;
+overflow: hidden;
+
+}
+
+.Profile-img img{
+
+  width: calc(100% - 9px);
+  height: calc(100% - 9px);
+  border-radius: 50%;
+  object-fit: cover;
+  z-index: 2;
+}
+
+.Profile-img::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:50%;
+
+ background: linear-gradient(
+  135deg,
+  #14532D,
+  #15803D,
+  #22C55E
+);
+
+  z-index:0;
+}
+
+.Profile-img img{
+  position:relative;
+  z-index:2;
+}
+
+
+
+
+/* details-part --> CSS */
+
+.details{
+  display: flex;
+  flex-direction: column;
+  gap:22px;
+  max-width: 600px;
+}
+
+.details h2{
+  font-size: 2.7rem;
+
+}
+
+.details h2 span{
+  background: linear-gradient(to right, #BC8DA7 ,#EFF2EF); 
+  padding-bottom: 2px;
+  border-bottom: 2px solid #B3D6C6;
+  color: transparent;
+   -webkit-background-clip: text;
+}
+
+.details h3{
+
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  gap:11px;
+  white-space:nowrap;
+  overflow: hidden;
+}
+
+
+.details h3 span{  
+  overflow: hidden;
+  white-space: nowrap;
+  min-width: 130px;
+  display: inline-block;
+}
+/* //------------------------------------ typing effect-------------------------------------------------// */
+ #typing_effect{
+
+    background: linear-gradient(var(--clr1),var(--clr2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  };
+
+
+
+
+.details p {
+
+  font-size: 1.22rem;
+  
+  text-align: justify;
+}
+
+
+.details h3 {
+
+  font-size: 2.5rem;
+}
+
+
+
+
+/* blink-effect in thw txt */
+
+
+
+.details h3 span::after{
+  content: " | ";
+  margin-left: 5px ;
+  animation:  text-effect 0.7s steps(1) 
+  infinite;
+}
+
+@keyframes text-effect {
+  0%,100%{
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+}
+
+
+
+/* bottom part */
+
+.bottom{
+display: flex;
+flex-direction: column;
+gap: 30px;
+}
+
+.bottom button{
+  width: 12rem;
+  height: 0.9rem 0;
+  font-size: 1.4rem;
+  font-weight: 600;
+  border-radius: 17px;
+  background: #B6B8D6;
+  cursor: pointer;
+  border: none;
+  transition: all ease 0.33s;
+}
+
+.bottom button:hover{
+box-shadow: 0 12px 35px rgba(120, 129, 200, 0.728);
+}
+
+
+.social-icon{
+  display: flex;
+  gap: 20px;
+  
+  align-items: center;
+
+  
+}
+
+
+.social-icon a{
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: linear-gradient(
+    135deg,
+    #93C5FD,
+    #C4B5FD
+  );
+  /* color: white; */
+  font-size: 1.4rem;
+  box-shadow: 0 8px 20px rgba(147, 197, 253, 0.25);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+
+.social-icon a i{
+
+  font-size: 3.2rem;
+}
+
+.social-icon a:hover{
+  color: #a371a2;
+}
+/* media queary use */
+
+
+@media screen and (width >= 1024px) {
+  #home.content.active{
+    margin: 3.2rem auto;
+
+  }
+
+  .Profile-img{
+    width: 400px;
+    min-height: 400px;
+
+  }
+
+  .details{
+    gap:33px
+  }
+
+  .details h2 {
+
+    font-size: 5rem;
+
+  }
+
+
+  .details h3 {
+
+    font-size: 2.8rem;
+  }
+
+
+
+  .details p{
+    font-size: 1.6rem;
+
+  }
+  
+}
+
+
+
+
+
+@media screen and (width >= 760px) {
+  #home.content.active{
+    display: grid;
+    grid-template-columns: auto auto;
+   justify-content: space-between;
+   gap:3.5rem;
+   width: 100%;
+   max-width: 100%;
+
+  }
+
+
+  .details h2 {
+
+    font-size:  3rem;
+
+  }
+ 
+  .details h3 {
+
+    font-size:  2.5rem;
+
+  }
+
+  .social-icon{
+    font-size: 3rem;
+    
+  }
+ 
+  .bottom{
+    flex-direction: row;
+    gap:22px
+  };
+
+  .bottom button{
+     width: 12rem;
+    padding: 0.8rem 0;
+    font-size: 1.2rem;
+    border-radius: 50px;
+  }
+  
+}
+
+@media (max-width: 480px){
+
+  .details h2{
+    font-size: 2rem;
+    line-height: 1.2;
+  }
+
+  .details h3{
+    font-size: 1.5rem;
+  }
+
+  .details p{
+    font-size: 1rem;
+  }
+
+}

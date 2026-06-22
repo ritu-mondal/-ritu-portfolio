@@ -1,0 +1,126 @@
+.contact-media{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.8rem;
+  margin-top: 2rem;
+}
+
+.media{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  min-height: 180px;
+  padding: 1.5rem;
+
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 20px;
+
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+.media:hover{
+  transform: translateY(-10px) scale(1.03);
+
+  border-color:rgb(141, 29, 159);
+
+  box-shadow:
+    0 0 15px rgba(92, 3, 3, 0.3),
+    0 0 30px rgba(206, 144, 9, 0.15);
+}
+
+.media span{
+  width: 75px;
+  height: 75px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: rgba(124,252,0,0.1);
+  border: 2px solid rgba(124,252,0,0.3);
+
+  transition: all 0.4s ease;
+}
+
+.media:hover span{
+  transform: rotate(10deg) scale(1.1);
+  box-shadow: 0 0 20px rgba(130, 27, 171, 0.607);
+}
+
+.media i{
+  font-size: 2.5rem;
+  color: black;
+}
+
+
+.media i:hover{
+  font-size: 2.5rem;
+  color: rgb(130, 54, 133);
+}
+.contact-value p{
+  margin-top: 1rem;
+  color:rgba(73, 25, 103, 0.87);
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.contact-value a{
+  color:black;
+  text-decoration: none;
+  font-size: 1.26rem;
+  transition: 0.3s;
+  font-weight: 700;
+}
+
+.contact-value a:hover{
+  color: rgba(197, 12, 188, 0.971);
+}
+
+/* Tablet */
+@media (max-width: 992px){
+  .contact-media{
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px){
+
+  .contact-media{
+    grid-template-columns: repeat(2,1fr);
+    gap: 1rem;
+  }
+
+  .media{
+    min-height: 130px;
+    padding: 1rem;
+  }
+
+  .media span{
+    width: 55px;
+    height: 55px;
+  }
+
+  .media i{
+    font-size: 1.8rem;
+  }
+
+  .contact-value p{
+    font-size: 1rem;
+  }
+
+  .contact-value a{
+    font-size: 0.8rem;
+    word-break: break-word;
+  }
+}

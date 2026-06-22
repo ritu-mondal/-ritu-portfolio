@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="style/home-page.css">
+  <link rel="stylesheet" href="style/about-page.css">
+  <link rel="stylesheet" href="style/contact-page.css">
+  <link rel="stylesheet" href="style/project-page.css">
+
+
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inconsolata:wdth,wght@62.5,200..900&display=swap" rel="stylesheet">
+
+  <!-- Basic Icons -->
+<link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet">
+<!-- Filled Icons -->
+<link href="https://cdn.boxicons.com/3.0.8/fonts/filled/boxicons-filled.min.css" rel="stylesheet">
+<!-- Brand Icons -->
+<link href="https://cdn.boxicons.com/3.0.8/fonts/brands/boxicons-brands.min.css" rel="stylesheet">
+
+<script src="https://kit.fontawesome.com/f3467ac981.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+  <div class="main-container">
+
+  <!-- header Part -->
+       <header>
+        <div class="ritu-mini-pic">
+          <img src="assets/Profile.png" alt="server Error !!!">
+          <h2>Ritu Mondal</h2>
+        </div>
+<!-- menu-area use for : maintaied responsive -->
+
+        <div class="menu-area">
+          <input type="checkbox"  id="menu-toggle" hidden>
+          <label for="menu-toggle" class="menu-icon"><i class="bx bx-list"></i></label>
+          <label for="menu-toggle" id="overlay"></label>
+        
+
+
+ <!-- Personal Details & Certificates -no need to change anything in this portion-->
+
+        <nav>
+          <a href="#" style="--i:1 " data-tab="home" class="navlink active">Home</a>
+          <a href="#" style="--i:2" data-tab="about" class="navlink ">About</a>
+          <a href="#" style="--i:3" data-tab="projects" class="navlink ">Projects</a>
+          <a href="#" style="--i:5" data-tab="contact" class="navlink ">Contact</a>
+        </nav>
+              </div>
+
+       </header>
+
+<!-- header part complete//////-no need to change anything in this portion-------main part (top view ) -->
+
+
+
+
+<!-- body-part start -->
+
+<section class="content active" id="home">
+   <div class="details">
+    <h2>
+      <span>RITU </span>
+      MONDAL
+    </h2>
+    <h3>
+      I'm
+      <span id="typing_effect"></span>
+    </h3>
+    <p>Hi, I'm Ritu Mondal, a student of Kalyani Government Engineering College and a passionate web developer. This portfolio showcases my skills, projects, and learning journey in software development. I enjoy building modern, user-friendly web applications and continuously exploring new technologies to enhance my problem-solving and development abilities.</p>
+   <div class="bottom">
+    <button>Download Resume</button>
+
+     <div class="social-icon">
+            <!-- linkedin -->
+      <a href="https://www.linkedin.com/in/ritu-mondal-24b0b220a/" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-linkedin"></i>
+      </a>
+              
+      <a href="#"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.instagram.com/ritu61965?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://www.facebook.com/profile.php?id=100080126683653"><i class="fa-brands fa-square-facebook"></i></a>
+      
+
+    </div>
+   </div>
+
+   </div>
+
+   <!-- 2nd child---right part -->
+
+  <div class="Profile-img">
+    <img src="assets/image.jpeg" alt="Profile-Picture: Ritu Mondal">
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+<!-- /--------------------------------------------------------------------------About page -->
+<section id="about" class="content" >
+
+  <div class="sidebar">
+     <h3>About Me !</h3>
+   <p>
+    I’m Ritu Mondal, a B.Tech CSE student at Kalyani Government Engineering College with a diploma in Computer Science & Technology. I enjoy creating user-friendly applications, solving problems, and continuously learning new technologies.
+</p>
+
+    <!-- left-side->about.js -->
+   <div class="tabs">
+      
+    
+    
+      <span data-section="education" class="tab">
+        
+        Education
+
+      </span>
+
+
+
+       <span data-section="skills" class="tab">
+
+        Skills
+
+       </span>
+       
+       <span data-section="programming" class="tab">
+        
+        Programming 
+
+      </span>
+
+
+       <span data-section="about-me" class="tab">
+
+        About Me
+
+      </span>
+
+
+   </div>
+  </div>
+
+
+
+
+
+
+  <aside id="programming" class="tab-content">
+
+  <h2>Programming <span>Languages</span></h2>
+
+  <p>
+    Languages and technologies I use for problem solving,
+    web development, and software development.
+  </p>
+
+  <div class="programming-list"></div>
+
+</aside>
+
+  <!--/-------------------------active----------------------------------------------- right-side-> about.js -->
+
+
+<aside id="education" class="tab-content active">
+
+  <h2>My <span>Education
+
+  </span>
+</h2>
+
+ <p>
+  My educational background has built a strong foundation in programming, problem-solving, and modern technologies.
+</p>
+
+
+  <div  class="education-list">
+       
+  </div>
+
+
+</aside>
+<!--/--------------------____------------------- education -->
+
+<aside id="skills" class="tab-content ">
+  <h2>My <span>Skills
+
+  </span></h2>
+
+ <p>
+  A collection of technologies and tools I use to develop modern, efficient, and scalable applications.
+</p>
+
+  <div class="skill-list">
+    
+  </div>
+</aside>
+
+<aside id="about-me" class="tab-content ">
+
+  <h2>About <span>Me
+
+  </span></h2>
+<p>
+Get to know more about my background, interests, skills, and career aspirations in technology.
+</p>
+ <div class="my-info"></div>
+</aside>
+
+</section>
+
+
+
+
+
+
+
+<!--///////////////////Project -Tab-->
+
+<section id="projects" class="content" >
+  
+
+  <div class="projects">
+    
+  </div>
+</section>
+
+
+
+<!--///////////////////conatct-Tab-->
+
+
+<section id="contact" class="content" >
+   <div class="contact-info">
+    <h2>wwww
+      <span>together</span>
+    </h2>
+    <p>
+I'm Ritu Mondal, a B.Tech CSE student passionate about AI/ML, Data Science, Data Analytics, and Full-Stack Web Development. I love building intelligent solutions, uncovering insights from data, and creating modern, user-friendly web applications. With a continuous learning mindset and strong problem-solving skills, I aim to develop innovative technologies that make a real-world impact. Feel free to connect with me for collaborations, projects, internships, or exciting opportunities.
+</p>
+    <div class="contact-media">
+      
+    </div>
+   </div>
+</section>
+
+  </div>
+
+
+
+
+  
+<script src="script/script.js" defer></script>
+<script src="script/text-animation.js" defer></script>
+<script src="script/about.js" defer></script>
+<script src="script/contact.js" defer></script>
+<script src="script/projects.js" defer></script>
+<!-- defer use for : late loading  -->
+</body>
+</html>

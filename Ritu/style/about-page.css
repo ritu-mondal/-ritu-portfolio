@@ -1,0 +1,288 @@
+:root{
+
+  --border : #96E8BC;
+}
+
+#about.content.active{
+  width: 100%;
+  margin: 2rem auto;
+  display: grid;
+  grid-template-columns: repeat(1,1fr);
+  gap:2rem;
+}
+
+
+.sidebar{
+  display: flex;
+  flex-direction: column;
+  gap:1.5rem;
+  max-width: 450px;
+  margin:0 auto;
+}
+
+.sidebar h3{
+  font-size: 2rem;
+}
+
+/* about-me -below font size */
+.sidebar p{
+  font-size:1.1rem;
+  text-align: justify;
+}
+
+.sidebar .tabs{
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+
+
+/* side-box effect */
+.sidebar .tabs span{
+  border: 2px solid transparent;
+  text-align: center;
+  padding: 1rem;
+  font-size: 1.25rem;
+  font-weight: 900;
+  border-radius: 15px;
+   background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.2);
+  transition: all linear 0.35s;
+}
+
+.sidebar .tabs span:hover{
+  border-color:#48304D;
+  cursor: pointer;
+  color:rgba(73, 25, 103, 0.87);
+}
+
+.tab.active{
+  border: 2px solid #48304D
+  !important;
+   color: #000000;
+}
+
+.tab-content{
+  display: none;
+}
+
+.tab-content.active{
+  display: inline-flex;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+aside h2{
+  font-size: 2rem;
+}
+
+aside h2 span{
+   background: linear-gradient(
+    to right,
+    #7cf03d,
+    #00d4ff
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.experience-list,
+.education-list,
+.my-info{
+  display: grid;
+  grid-template-columns: repeat(1,1fr);
+  gap: 2rem;
+  overflow-y:auto;
+  max-height: 300px;
+  padding: 1rem;
+}
+
+.skill-list,
+.programming-lis{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap:2rem;
+  overflow-y: auto;
+  max-height: 300px;
+  padding: 1rem;
+}
+
+.education-list::-webkit-scrollbar,
+.skill-list::-webkit-scrollbar,
+.programming-list::-webkit-scrollbar,
+.my-info::-webkit-scrollbar{
+
+  width: 5px;
+
+}
+
+.education-list::-webkit-scrollbar-thumb,
+.skill-list::-webkit-scrollbar-thumb,
+.programming-list::-webkit-scrollbar-thumb,
+.my-info::-webkit-scrollbar-thumb{
+  background: linear-gradient(
+    180deg,
+    #7cf03d,
+    #00d4ff
+  );
+  border-radius: 10px;
+}
+
+.education-box{
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem; 
+  border: 2px solid transparent;
+  padding: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  background: linear-gradient(
+  135deg,
+  #0f4c75,
+  #3282b8
+);
+  transition: all linear 0.25s;
+}
+
+
+
+.skill-box:hover,
+.education-box:hover{
+  border-color: var(--green);
+  box-shadow: 5px 5px 5px var(--border),-5px 5px 5px var(--border),
+  5px -5px 5px var(--border),-5px -5px 5px var(--border);
+}
+
+.skill-box{
+  height: 10rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: 10px;
+  border: 2px solid var(--disabled);
+  background: var(--disabled);
+  cursor: pointer;
+  transition: all linear 0.3s;
+
+
+}
+.programming-list{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+
+  overflow-y: auto;
+  max-height: 300px;
+  padding: 1rem;
+}
+ .skill-box img{
+  width:4rem;
+  height:auto;
+}
+
+.skill-box img{
+  width: 6em;
+  height: auto;
+  
+}
+
+.education-box h4{
+  font-size: 1.4rem;
+
+}
+
+.education-box h3{
+  font-size: 1.3rem;
+  color: #80DED9;
+}
+
+.education-box p{
+  text-align: justify;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.company-name{
+  display: flex;
+  align-items: center;
+  gap: 0.5rem ;
+}
+
+.company-name span{
+  border: 6px solid var(--green);
+  border-radius: 50%;
+}
+
+.company-name p{
+  font-size: 1rem;
+}
+
+
+
+.my-info{
+  font-size: 1.3rem;
+  font-weight: 800;
+
+}
+
+.info-box{
+  display: grid;
+  grid-template-columns: subgrid;
+}
+
+.info-box span:first-child{
+ color:#9D5C63;
+}
+
+
+@media screen and (width>=768px){
+  #about.content.active{
+    grid-template-columns: repeat(7 , 1fr);
+    gap: 3rem;
+  }
+  
+  .sidebar{grid-column: span 3;}
+
+  .sidebar .tabs{gap: 1.5rem;}
+
+  .tab-content.active{min-width: 100%;
+    margin: 0;
+    grid-column: span 4;}
+
+  aside h2{font-size: 3rem;}
+
+  aside p{font-size: 1.3rem;}
+
+  .education-box{font-size: 1.5rem;}
+
+  .company-name p {font-size: 1.2rem;}
+
+  .skill-list,
+.programming-list{
+  grid-template-columns: repeat(3,1fr);
+}
+
+  .my-info{grid-template-columns: repeat(2,1fr);font-size: 1.7rem;gap: 2rem 1rem;}
+}
+
+@media screen and (width>=1024px){
+  #about.content.active{
+    gap: 5rem;
+  }
+  
+
+  .education-box h3 {font-size: 1.8rem;}
+
+  .company-name p {font-size: 1.2rem;}
+}
+
